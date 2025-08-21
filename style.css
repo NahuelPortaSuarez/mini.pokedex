@@ -9,3 +9,57 @@ body {
 img { 
     width: 150px; 
 }
+html, body {
+    height: 100%;
+    margin: 0%;
+    background-image: url(https://wallpapercave.com/wp/wp6479322.jpg);
+    background-size: cover;
+    background-attachment: fixed;
+    background-position: center;
+    position: relative;   
+}
+#container{
+     text-align: center;
+      
+}
+#lapokedek{
+    
+    display: inline-block;
+    font-size: 2rem;
+    transition: 0.5s ease;
+    color: white;
+    font-size: 300%;
+}
+#lapokedek:hover{
+    color: black;
+    animation: movimientoSalvaje 0.5s ease;
+}
+
+@keyframes movimientoSalvaje {
+    0% { transform: translateX(0); }
+    25% { transform: translateX(10px); }
+    50% { transform: translateX(-10px); }
+    75% { transform: translateX(10px); }
+    100% { transform: translateX(0); }
+}
+.fondo {
+    background-color: black;
+    color: white;
+    border-radius: 15px;
+    text-align: center;
+    max-width: fit-content;
+    margin: 1rem auto;
+}
+.centrador {
+    text-align: center;
+    align-items: center;
+    flex-direction: column;
+    justify-content: center;
+}
+#pokemonInput, #buscarBtn {
+    text-align: center;
+    margin-top: 1rem;
+    padding: 5px;
+    font-size: 13px;
+    margin: 5px;
+}

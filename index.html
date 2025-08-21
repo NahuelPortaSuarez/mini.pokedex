@@ -1,17 +1,21 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
+    <!-- Bootstrap CSS -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
     <meta charset="UTF-8">
     <title>Mini Pokedex</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <h1>Mini Pokedex</h1>
+    <div id="container" class="d-flex flex-column justify-content-center align-items-center ">
+    <h1 id="lapokedek">Mini Pokedex</h1>
     <input type="text" id="pokemonInput" placeholder="Nombre o número">
     <button id="buscarBtn">Buscar</button>
 
     <div id="resultado"></div>
-
+</div>
     <script src="script.js"></script>
 </body>
 </html>
